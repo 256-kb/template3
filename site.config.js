@@ -50,7 +50,7 @@ window.SITE_CONFIG = {
     ctaPrincipal: "Demander un devis technique",
     ctaSecondaire: "Consulter les prestations",
     image: "images/hero.jpg",
-    imageAlt: "Tableau électrique résidentiel moderne impeccablement câblé avec disjoncteurs alignés",
+    imageAlt: "Électricien contrôlant un tableau électrique européen sur rail DIN avec disjoncteurs et conducteurs repérés bleu, noir et vert-jaune",
     chiffresCles: [
       { valeur: "Qualit'EnR", label: "Certifié RGE & IRVE" },
       { valeur: "NF C 15-100", label: "Conformité & sécurité" },
@@ -120,20 +120,23 @@ window.SITE_CONFIG = {
     items: [
       {
         image: "images/real-1.jpg",
-        titre: "Borne de recharge murale 7,4 kW",
+        alt: "Voiture électrique bleue en charge sur une borne murale résidentielle fixée sur un mur en briques à côté du garage",
+        titre: "Borne de recharge murale à domicile",
         lieu: "Rezé (44400)",
         categorie: "IRVE",
-        description: "Wallbox installée en garage béton avec goulotte aluminium, délestage dynamique et protection différentielle type F."
+        description: "Installation d'une borne murale sur façade de garage avec câble Type 2, ligne dédiée au tableau et protection différentielle adaptée."
       },
       {
         image: "images/real-2.jpg",
-        titre: "Éclairage architectural LED pièce de vie",
+        alt: "Pièce de vie rénovée avec parquet bois clair, mur de briques apparentes et deux rails de spots LED au plafond",
+        titre: "Éclairage intérieur sur rails LED",
         lieu: "Vertou (44120)",
         categorie: "Rénovation",
-        description: "Spots encastrés basse luminance 2700K sur variateurs, éclairage indirect cuisine et appareillage noir mat."
+        description: "Création de deux lignes d'éclairage LED orientables sur rails noirs mats, appareillage encastré sobre et mise aux normes des prises."
       }
     ]
   },
+  creditsPhotos: "Photographies de démonstration libres de droits via Pexels.",
   avisGoogle: {
     note: "4,9",
     nombre: 53,
